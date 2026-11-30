@@ -7,6 +7,7 @@ The files are ready for GitHub Pages. Upload the files and folders from this ZIP
 | Homepage text and invitation | index.html |
 | Application instructions | call.html |
 | Bios, affiliations, or personal links | team.html |
+| Project schedule | timeline.html |
 | Colors, paragraph alignment, or portrait size | style.css |
 | The downloadable call | Call-for-Research-Coauthors.pdf |
 

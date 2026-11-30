@@ -20,3 +20,14 @@ nav a[aria-current="page"]{font-weight:750}
 .funders img{display:block;width:min(240px,65vw);height:auto;background:white;border-radius:.35rem}
 @media(max-width:690px){.profiles{grid-template-columns:1fr}}
 
+
+.funding{margin:1.2rem 0;color:var(--lime)}
+.sources{font-size:.875rem;color:#3b5e58}
+.schedule h1{font-size:clamp(3rem,7vw,6rem)}
+.milestones{list-style:none;margin:2.5rem 0;padding:0 0 0 1.3rem;border-left:2px solid var(--line)}
+.milestones li{position:relative;display:grid;grid-template-columns:9rem 1fr;gap:1.4rem;padding:0 0 2.3rem}
+.milestones li::before{content:"";position:absolute;left:-1.75rem;top:.45rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--green);outline:4px solid var(--paper)}
+.milestones .phase{font-weight:750;margin:0;color:var(--green)}
+.milestones h2{font-size:clamp(1.55rem,3vw,2.35rem);margin:0 0 .45rem}
+.milestones p{margin:0}
+@media(max-width:600px){.milestones li{grid-template-columns:1fr;gap:.35rem}}
